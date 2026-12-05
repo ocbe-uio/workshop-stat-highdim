@@ -2,9 +2,9 @@
 
 Workshop website for **Statistical Principles in Machine Learning for Small Biomedical Data**
 
-Date: Friday 12 December 2025, 09:00-12:00
+Date: Monday 07 December 2026, 13:00-16:00
 
-Room: Prolog (room 2465), Ole-Johan Dahls hus (OJD)
+Room: Auditorium 4, Life Science Building, UiO
 
 Instructor: Manuela Zucknick
 
