@@ -6,7 +6,7 @@ format:
     code-tools: false
 ---
 
-Here are some preparation information for the participants.
+Here is some preparation information for the participants.
 
 ## Software
 
