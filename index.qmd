@@ -2,7 +2,7 @@
 title: "Statistical Principles in Machine Learning for Small Biomedical Data"
 ---
 
-Date: **Friday 07 December 2026, 13:00-16:00**
+Date: **Monday 07 December 2026, 13:00-16:00**
 
 Room: **Auditorium 4, Life Science Building, UiO**
 
